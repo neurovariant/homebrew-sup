@@ -1,8 +1,8 @@
 class Sup < Formula
   desc "NEON/AVX2, AOT trigram, MCP & layered Git code search suite"
   homepage "https://github.com/neurovariant/Superior"
-  url "https://github.com/neurovariant/Superior/releases/download/v0.3.1/superior-v0.3.1-src.tar.gz"
-  sha256 "bdfb837b91f8d43e23db1d5f10bd33cc137d4d4611ef67b42768713bd2f6e464"
+  url "https://github.com/neurovariant/Superior/releases/download/v0.3.2/superior-v0.3.2-src.tar.gz"
+  sha256 "250f7ba5faa5ed09547c75e0057039a390a1a29601ae880e7533cfdc750042a4"
   license "MIT"
   head "https://github.com/neurovariant/Superior.git", branch: "main"
 
