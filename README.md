@@ -2,7 +2,7 @@
 
 Official Homebrew tap for [`neurovariant/Superior`](https://github.com/neurovariant/Superior).
 
-Installs `sup`, `sup-aot`, `supd`, and (on macOS) `sup-metal` together in one prefix so `sup aot`, `sup serve`, and `sup gpu` work out of the box.
+Installs `sup`, `sup-aot`, `sup-mcp`, `supd`, and (on macOS) `sup-metal` together in one prefix so `sup aot`, `sup mcp`, `sup serve`, and `sup gpu` work out of the box.
 
 ## Install
 
@@ -22,6 +22,7 @@ brew install neurovariant/sup/sup
 ```sh
 sup --version
 sup aot --version
+sup mcp --version
 sup serve --version
 sup gpu --version   # macOS Apple Silicon only
 ```
